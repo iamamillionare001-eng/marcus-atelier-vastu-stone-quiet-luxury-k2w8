@@ -25,7 +25,7 @@ body.dark-mode{
 html,body{max-width:100%;overflow-x:hidden}
 
 /* Base body styling */
-body{background:var(--basalt);color:var(--travertine);font-family:var(--font-body);font-size:clamp(0.875rem,1vw,1rem);line-height:1.7;-webkit-font-smoothing:antialiased}
+body{background:var(--basalt);color:var(--traveltine);font-family:var(--font-body);font-size:clamp(0.875rem,1vw,1rem);line-height:1.7;-webkit-font-smoothing:antialiased}
 
 /* Typography */
 h1,h2,h3{font-family:var(--font-display);font-weight:300;line-height:1.15}
@@ -64,6 +64,18 @@ h2{font-size:clamp(1.8rem,4vw,3rem)}
 .btn-primary:hover{background:var(--travertine);border-color:var(--travertine)}
 .btn-ghost{border-color:var(--taupe);color:var(--travertine)}
 .btn-ghost:hover{border-color:var(--bronze);color:var(--bronze)}
+
+/* Gallery toggle specific styling */
+.gallery-toggle{
+  background:var(--travertine);
+  color:transparent;
+  border-color:transparent;
+}
+.gallery-toggle:hover{
+  background:transparent;
+  color:var(--bronze);
+  border-color:var(--bronze);
+}
 
 /* Hero Metrics */
 .hero-metrics{position:relative;display:flex;gap:clamp(2rem,5vw,4rem);margin-top:4rem;flex-wrap:wrap}
