@@ -20,23 +20,6 @@ const playClick = () => {
   osc.stop(ctx.currentTime + 0.05);
 };
 
-/* ---------- Theme toggle (Evening Gallery) ---------- */
-const themeToggle = $('#theme-toggle');
-const body = document.body;
-const setTheme = (dark) => {
-  if (dark) {
-    body.classList.add('dark-mode');
-    themeToggle.textContent = 'Day';
-  } else {
-    body.classList.remove('dark-mode');
-    themeToggle.textContent = 'Evening';
-  }
-  localStorage.setItem('darkMode', dark);
-};
-themeToggle.addEventListener('click', () => setTheme(!body.classList.contains('dark-mode')));
-const saved = localStorage.getItem('darkMode') === 'true';
-setTheme(saved);
-
 /* ---------- Navigation ---------- */
 const nav = $('#nav');
 const navLinks = $$('.nav-links a');
